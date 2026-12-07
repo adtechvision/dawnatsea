@@ -1,0 +1,5 @@
+{
+  "name": "mods-cua-anh",
+  "owner": { "name": "local" },
+  "plugins": [{ "name": "binh-minh-tren-bien", "source": "./" }]
+}
